@@ -1,0 +1,11 @@
+{
+    "scan_interval": 5,
+    "timeout": 1,
+    "history_enabled": true,
+    "oui_enabled": true,
+    "hostname_resolution": true,
+    "max_workers": 64,
+    "max_hosts": 1024,
+    "miss_tolerance": 3,
+    "unicode": "auto"
+}
